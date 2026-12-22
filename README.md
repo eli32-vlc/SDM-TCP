@@ -1,7 +1,7 @@
 # SDM-TCP - Software Defined Modem
 
 [![Build Status](https://github.com/eli32-vlc/SDM-TCP/workflows/Build%20SDM-TCP/badge.svg)](https://github.com/eli32-vlc/SDM-TCP/actions)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MITNC Strict](https://img.shields.io/badge/License-MITNC%20Strict-yellow.svg)](LICENSE)
 
 A cross-platform software-defined modem that transmits data over audio channels with support for Android and macOS.
 
@@ -85,4 +85,4 @@ The SDM-TCP protocol uses FSK (Frequency Shift Keying) modulation to transmit bi
 
 ## License
 
-MIT License
+New license grants for owner-controlled material are under **MITNC Strict (Zenith Source-Available No-Claude License, v1.0)**. See [LICENSE](LICENSE). This is source-available, not open source. Previously granted rights and third-party license terms remain unaffected.
